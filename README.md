@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=560&lines=%E2%99%A1+Hai%2C+aku+Varel!+(%E3%80%83%EF%BF%A3%CF%89%EF%BF%A3%E3%80%83)%E3%82%9E;%E2%9C%A7+Ngoprek+server+di+home+lab+yang+cozy~;%E2%9C%A7+Ngajarin+AI+lokal+buat+jagain+jaringan;%E2%9C%A7+Calon+mahasiswa+Teknik+Informatika+%E2%98%86" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=560&lines=%E2%99%A1+Hai%2C+aku+Varel!+(%E3%80%83%EF%BF%A3%CF%89%EF%BF%A3%E3%80%83)%E3%82%9E;%E2%9C%A7+Ngoprek+server+di+home+lab+yang+cozy~;%E2%9C%A7+Ngajarin+AI+lokal+buat+jagain+jaringan;%E2%9C%A7+Mahasiswa+Teknik+Informatika+%E2%98%86" alt="typing" />
   </a>
 </p>
 
